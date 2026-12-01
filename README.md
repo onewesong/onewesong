@@ -29,7 +29,6 @@
 - 🔧 [mcphub](https://github.com/r9s-ai/mcphub) - Connect local. Govern globally.
 - 🔧 [cleandisk](https://github.com/onewesong/cleandisk) - A disk cleaning tool customized for developers' usage scenarios | 针对开发人员使用场景定制的磁盘清理工具
 - 📈 [notify](https://github.com/onewesong/notify) - A Go + Gin notification service template with email delivery, admin panel, SQLite, Docker Compose, and tag-based GitHub release.
-- 🔄 [code-switch](https://github.com/onewesong/code-switch) - A lightweight Claude Code model/provider switcher | 一个精简的 Claude Code 模型/服务商快速切换神器
 - 🤖 [docs2mcp](https://github.com/r9s-ai/docs2mcp) - Turn local documentation into a remote, read-only MCP server for AskMesh, Claude, Codex, and any compatible AI agent.
 - 🎭 [mock-server](https://github.com/onewesong/mock-server) - A Mock Server with visual management dashboard | 带可视化管理台的 Mock Server (Go/Gin + Vue3/Vite)
 - 💻 [open-playcode](https://github.com/onewesong/open-playcode) - A lightweight online code editor like playcode.io with HTML/CSS/JS editing and live preview | 轻量在线代码编辑器，支持 React/JSX
@@ -43,6 +42,7 @@
 - ⚡ [goforeach](https://github.com/onewesong/goforeach) - Run commands concurrently with goroutines | 使用 goroutine 并发执行命令的命令行工具
 - 🔧 [goforward](https://github.com/onewesong/goforward) - goforward is a foward tcp stream tool implemented by golang, even across protocols
 - 🌍 [openries](https://github.com/onewesong/openries) - A Chrome extension for intelligent terminology translation with LLM | 基于大语言模型的智能术语混合翻译浏览器扩展
+- 🔄 [code-switch](https://github.com/onewesong/code-switch) - A lightweight Claude Code model/provider switcher | 一个精简的 Claude Code 模型/服务商快速切换神器
 
 ## GitHub Activity | GitHub 活动
 
