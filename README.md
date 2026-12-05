@@ -22,6 +22,7 @@
 - 🎭 [http-mock](https://github.com/edgefn/http-mock) - for mock http response
 - 📚 [ai-wiki](https://github.com/NotebookAI/ai-wiki) - An AI/LLM/RAG/Agent glossary for everyone interested in AI | AI 专业名词百科，用不吓人的语言帮你看懂 AI 世界
 - 🔧 [echo-crate](https://github.com/onewesong/echo-crate) - Aggregate various data sources to achieve the freedom of listening to music | 聚合各大数据源实现听歌自由
+- ⚡ [goforeach](https://github.com/onewesong/goforeach) - Run commands concurrently with goroutines | 使用 goroutine 并发执行命令的命令行工具
 - 🔗 [shorturl](https://github.com/onewesong/shorturl) - A minimalist self-hosted URL shortener service | 极简自用短链接服务
 - 📊 [codex-usage-ui](https://github.com/onewesong/codex-usage-ui) - Local Codex usage dashboard with Streamlit, CLI output, and change-based history collection
 - 📊 [codex-viz](https://github.com/onewesong/codex-viz) - Local-first dashboard for Codex sessions with trends, token usage, tools, and word cloud | Codex 本地数据分析仪表盘
@@ -39,7 +40,6 @@
 
 ### Legacy Work | 早期作品
 
-- ⚡ [goforeach](https://github.com/onewesong/goforeach) - Run commands concurrently with goroutines | 使用 goroutine 并发执行命令的命令行工具
 - 🔧 [goforward](https://github.com/onewesong/goforward) - goforward is a foward tcp stream tool implemented by golang, even across protocols
 - 🌍 [openries](https://github.com/onewesong/openries) - A Chrome extension for intelligent terminology translation with LLM | 基于大语言模型的智能术语混合翻译浏览器扩展
 - 🔄 [code-switch](https://github.com/onewesong/code-switch) - A lightweight Claude Code model/provider switcher | 一个精简的 Claude Code 模型/服务商快速切换神器
