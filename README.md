@@ -29,6 +29,7 @@
 - 🔧 [mcphub](https://github.com/r9s-ai/mcphub) - Connect local. Govern globally.
 - 🔧 [cleandisk](https://github.com/onewesong/cleandisk) - A disk cleaning tool customized for developers' usage scenarios | 针对开发人员使用场景定制的磁盘清理工具
 - 📈 [notify](https://github.com/onewesong/notify) - A Go + Gin notification service template with email delivery, admin panel, SQLite, Docker Compose, and tag-based GitHub release.
+- 🔧 [wechat-notify](https://github.com/onewesong/wechat-notify) - 企业微信 Webhook 兼容的微信通知网关：Go 单二进制 + 内嵌 React 管理后台，多 API Key、消息前缀、限流与消息记录
 - 🤖 [docs2mcp](https://github.com/r9s-ai/docs2mcp) - Turn local documentation into a remote, read-only MCP server for AskMesh, Claude, Codex, and any compatible AI agent.
 - 🎭 [mock-server](https://github.com/onewesong/mock-server) - A Mock Server with visual management dashboard | 带可视化管理台的 Mock Server (Go/Gin + Vue3/Vite)
 - 💻 [open-playcode](https://github.com/onewesong/open-playcode) - A lightweight online code editor like playcode.io with HTML/CSS/JS editing and live preview | 轻量在线代码编辑器，支持 React/JSX
